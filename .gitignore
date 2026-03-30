@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+FastApi/
+venv/
+
+# Environment variables (CRITICAL 🔐)
+.env
+
+# OS / editor junk
+.DS_Store
+.vscode/
